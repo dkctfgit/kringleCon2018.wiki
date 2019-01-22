@@ -7,3 +7,5 @@
 [Objective 2: Directory Browsing](https://github.com/dkctfgit/kringleCon2018/wiki/Objective-2:-Directory-Browsing)
 
 [Elf Terminal 3 (Tangle Coalbox): Lethal ForensicELFication Cranberry Pi Terminal](https://github.com/dkctfgit/kringleCon2018/wiki/Elf-Terminal-3-(Tangle-Coalbox):-Lethal-ForensicELFication-Cranberry-Pi-Terminal)
+
+[Objective 3: De Brujin Sequence](https://github.com/dkctfgit/kringleCon2018/wiki/Objective-3:-De-Brujin-Sequences)
