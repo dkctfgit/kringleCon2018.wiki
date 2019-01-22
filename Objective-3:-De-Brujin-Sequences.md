@@ -11,7 +11,7 @@ You can find this out by going to a website that can generate sequence for you s
 
 From doing this, the sequence length is 256.
 
-You can perform this via Burp Suite and perform a sniper attack on the checkpass.php which was the line 117 of the source code "xmlhttp.open("GET","checkpass.php?i=" + passcodeString + "&resourceId=" + resourceId, true);" as seen in the image above, you can see numbers can be changed to 0 - 3 and we can make sure the attack only performs attack where four digit numbers will only use number between 0 - 3. 
+You can perform this via Burp Suite and perform a sniper attack on the checkpass.php which was the line 117 of the source code "xmlhttp.open("GET","checkpass.php?i=" + passcodeString + "&resourceId=" + resourceId, true);" as seen in the image above, you can see symbols can be changed to 0 - 3 and we can make sure the attack only performs attack where four digit numbers will only use number between 0 - 3. 
 
 I tried using bruteforce instead while waiting for the burp to finish downloading, and managed to solve this via brute forcing faster than the download speed from the burp website which was taking 30 minutes.
 
