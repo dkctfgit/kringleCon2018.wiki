@@ -9,8 +9,11 @@ Ps command is is used to provide information about the currently running process
 We are going to use "ps aux" where 
 
 a = show processes for all users
+
 u = display the process's user/owner
+
 x = also show processes not attached to a terminal
+
 
 By doing this, we get this
 ![psaux](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/psaux.PNG)
