@@ -30,4 +30,4 @@ Q6) In 2017, Sam the snowman needed help reassembling pages torn from what?
 
 A)The Great Book
 
-![Answer](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/image.png)
+![answer](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/obj1answer.PNG)
