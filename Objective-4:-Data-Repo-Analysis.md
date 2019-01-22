@@ -13,7 +13,7 @@ All information on how to install trufflehog can be found in the hint 1 link abo
 
 This objective is a piece of cake with trufflehog as you only need 1 line of command to complete this.
 
-trufflehog https://git.kringlecastle.com/Upatree/santas_castle_automation
+**trufflehog https://git.kringlecastle.com/Upatree/santas_castle_automation**
 
 ![obj4output](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/obj4output2.PNG)
 
