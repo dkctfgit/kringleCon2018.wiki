@@ -29,6 +29,7 @@ After googling how to copy file with smbclient and path to directory, found http
 Which says: smbclient -U someuser%somepassword //10.0.1.250/Home --directory Public/Offline -c 'put test.deb'
 
 Following the answer from the forum, the smb line became:
+
 smbclient -U report-upload%directreindeerflatterystable //localhost/report-upload -c 'put report.txt'
 
 ![elf4done](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf4done.PNG)
