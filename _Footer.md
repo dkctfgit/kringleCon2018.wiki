@@ -1,0 +1,6 @@
+[Elf Terminal 1 (Bushy Evergreen): Essential Editor Skills Cranberry Pi Terminal](https://github.com/dkctfgit/kringleCon2018/wiki/Elf-Terminal-1-(Bushy-Evergreen):-Essential-Editor-Skills-Cranberry-Pi-Terminal)
+
+[Objective 1: Orientation Challenge](https://github.com/dkctfgit/kringleCon2018/wiki/Objective-1:-Orientation-Challenge)
+
+[Elf Terminal 2 (Minty Candycane): The Name Game Cranberry Pi terminal](https://github.com/dkctfgit/kringleCon2018/wiki/Elf-Terminal-2-(Minty-Candycane):-The-Name-Game-Cranberry-Pi-terminal)
+
