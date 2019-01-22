@@ -1,5 +1,3 @@
-# This is the KringleCon's first terminal Challenge
-
 Hint Provided: https://kb.iu.edu/d/afcz
 
 Objective description can be found in the image below. 
