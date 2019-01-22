@@ -15,7 +15,7 @@ Vi is powerful text editor. There are lots of command for Vi.
 But since he just wants us to exit the terminal, it is as easy as using ":q" to exit the command.
 
 ![elf1solve](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf1done.PNG)
-![exited]( https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/image.png)
+![exited](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf1ans.PNG)
 
 
 
