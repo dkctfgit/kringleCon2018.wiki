@@ -1,3 +1,7 @@
+Objective description can be found in the image below. 
+
+![obj1_descrip](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/Objective%201%20Description.PNG)
+
 Head to the Kringle History Kiosk, and it will have set of questions for you to answer. 
 All of the questions are based from KringleCon 2015 -2017. 
 
