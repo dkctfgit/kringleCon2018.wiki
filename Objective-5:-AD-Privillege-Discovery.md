@@ -13,7 +13,7 @@ VM I used is: https://www.virtualbox.org/wiki/Downloads
 1) Download the .ovf file from the website provided by KringleCon.
 2) For people who haven't used .ovf file before, it is simpler than installing via using .iso file. Simply go to top left, File -> Import Appliance -> select your .ovf file and it will set it up for you. 
 3) After it is set up, it will take you to the starting page. Click "setting" which is located next to the "new" botton and make sure to change settings to your approperiate setting. I used:
-   * **Linux Debian 64bit (This is very important. If you don't change this to 64bit, and use 32bit, it will not run     the VM and it will leave you with blackscreen)**
+   * **Linux Debian 64bit (This is very important. If you don't change this to 64bit, and use 32bit, it will not run     the VM**
    * 4096MB base memory
    * 128MB Video memory 
    * Enable 3D Acceleartion & Enable 2D Acceleration
