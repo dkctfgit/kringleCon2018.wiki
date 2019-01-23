@@ -1,9 +1,5 @@
 Hint Provided: https://tm4n6.com/2017/11/15/forensic-relevance-of-vim-artifacts/
 
-Objective description can be found in the image below.
-
-![elf3obj](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf3.PNG)
-
 Opening up the terminal, you get this
 
 ![obj3terminal](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/obj3terminal.PNG)
