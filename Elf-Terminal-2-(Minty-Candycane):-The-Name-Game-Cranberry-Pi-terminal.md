@@ -2,10 +2,6 @@ Hint Provided:
 1. https://ss64.com/ps/call.html
 2. https://www.digitalocean.com/community/questions/how-do-i-dump-an-sqlite-database
 
-Objective description can be found in the image below.
-
-![elf2q](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf2.PNG)
-
 Opening up The Name Game Cranberry Pi terminal, you get this
 
 ![elf2ter](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf2terminal.PNG)
