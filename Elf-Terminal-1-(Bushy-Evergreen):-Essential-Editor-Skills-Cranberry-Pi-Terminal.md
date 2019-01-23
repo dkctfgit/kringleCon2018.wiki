@@ -1,9 +1,5 @@
 Hint Provided: https://kb.iu.edu/d/afcz
 
-Objective description can be found in the image below. 
-
-![obj1_descrip](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/Objective%201%20Description.PNG)
-
 When we go and talk to Bushy Evergreen, he will provide a hint. After that, go to his terminal "Essential Editor Skill".
 The challenge follows:
 
