@@ -1,8 +1,5 @@
 Hint Provided: https://developers.google.com/web/fundamentals/performance/http2/
 
-Objective Description can be found in the image below
-![obj5](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/obj5.PNG)
-
 When we open the terminal, we see this
 ![elf5terminal](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf5terminal.PNG)
 
