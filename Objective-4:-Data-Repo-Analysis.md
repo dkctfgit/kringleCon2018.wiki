@@ -4,6 +4,9 @@ Hint Provided:
 
 Link provided by Kringlecon: https://git.kringlecastle.com/Upatree/santas_castle_automation
 
+Objective description can be found in the image below.
+![elf4obj](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf4obj.PNG)
+
 In order to solve this, you have to install Linux and install trufflehog.
 
 Trufflehog Searches through git repositories for secrets, digging deep into commit history and branches. This is effective at finding secrets accidentally committed.
