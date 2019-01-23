@@ -1,8 +1,5 @@
 Hint Provided: https://blog.rackspace.com/passwords-on-the-command-line-visible-to-ps
 
-Objective description can be found in the image below.
-![elf4obj](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf4obj.PNG)
-
 When we open this terminal we see this:
 ![elf4](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf4.PNG)
 
