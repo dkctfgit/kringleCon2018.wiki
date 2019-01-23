@@ -1,5 +1,9 @@
 Hint Provided: https://hackaday.com/2018/06/18/opening-a-ford-with-a-robot-and-the-de-bruijn-sequence/
 
+Objective description can be found in the image below.
+
+![elf3obj](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf3.PNG)
+
 The objective can be accessed from: https://doorpasscode.kringlecastle.com/?challenge=doorpasscode
 
 ![obj3door](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/obj3door.PNG)
