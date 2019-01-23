@@ -2,6 +2,10 @@ Hint Provided:
   1. https://portswigger.net/kb/issues/00600100_directory-listing
   2. On a website, finding browsable directories is sometimes as simple as removing characters from the end of a URL. - Minty       
 
+Objective description can be found in the image below.
+
+![elf2q](https://github.com/dkctfgit/kringleCon2018/blob/master/KringleCon2018/elf2.PNG)
+
 This objective can be accessed from: https://cfp.kringlecastle.com/
 
 Once you get into the website, click "Apply Now" button which will redirect you to: 
