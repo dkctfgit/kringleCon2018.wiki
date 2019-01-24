@@ -18,7 +18,7 @@ We will convert .evtx file to XML file using the evtx_dump.py python file. To do
 In the objective of this terminal, it says it is filled with failure and success. 
 So I'm going to try grepping "4625" which is the Windows Event code for failed log in.
 
-Using the grep command, we can find all of the ones with "4624". 
+Using the grep command, we can find all of the ones with "4625". 
 
 **"cat readable.xml | grep -n 4625"**
 
