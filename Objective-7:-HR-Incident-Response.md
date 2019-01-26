@@ -30,6 +30,7 @@ Since we have to use csv injection in this challenge, do note that if you use Mi
 Since I know I have to use the copy command, copy command works like this: copy filesource fieldest
 
 So in my notepad, I used **=cmd|'/C copy C:/candidate_evaluation.docx C:\careerportal\resources\public\whoa.docx' !A1** 
+
 This syntaxes can be found in hints and other csv injection websites for details. But we will be moving the cadidate_evaluation.docx to the public folder as whoa.docx.
 
 Once you submit the csv with the injection code, wait around 20 seconds or 1 minute to be safe. 
