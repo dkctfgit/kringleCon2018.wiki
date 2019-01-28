@@ -35,3 +35,5 @@
 [Objective 9.1: Catch the Malware](https://github.com/dkctfgit/kringleCon2018/wiki/Objective-9.1:-Catch-the-Malware)
 
 [Objective 9.2: Identify the Domain](https://github.com/dkctfgit/kringleCon2018/wiki/Objective-9.2:-Identify-the-Domain)
+
+[Objective 9.3: Stop the Malware](https://github.com/dkctfgit/kringleCon2018/wiki/Objective-9.3:-Stop-the-Malware)
