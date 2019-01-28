@@ -43,7 +43,7 @@ Load_env gets directory name from object.keys(process.env). So you end up with a
 
 Since we know that dev_mode is true, there must be a dev folder somewhere and code shows that there would be a folder based upon the process.env.DEV varaible. This tels us that /dev/ is a valid directory as it tells us an error "Error: EISDIR: illegal operation on a directory, read"
 
-That must mean that process.env.SSLKEYLOGFILEalso has a folder name of ssllogfile. 
+That must mean that process.env.SSLKEYLOGFILEalso has a folder name of sslkeylogfile. 
 
 Once we try using /sslkeylogfile/ directory, it will tell us that the access is restricted with an error 
 Error: ENOENT: no such file or directory, open '/opt/http2packalyzer_clientrandom_ssl.log/' which looks like whatever environment name we put in the url, it gives the content echoed back to us.  
